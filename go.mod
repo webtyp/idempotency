@@ -8,7 +8,7 @@ require (
 	webtyp.com/model v0.2.23
 	webtyp.com/orm v0.12.28
 	webtyp.com/router v0.4.19
-	webtyp.com/time v0.6.4
+	webtyp.com/time v0.6.8
 )
 
 require (
