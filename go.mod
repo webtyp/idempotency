@@ -7,7 +7,7 @@ require (
 	webtyp.com/json v0.5.40
 	webtyp.com/model v0.2.30
 	webtyp.com/orm v0.12.50
-	webtyp.com/router v0.5.15
+	webtyp.com/router v0.5.16
 	webtyp.com/time v0.6.8
 )
 
