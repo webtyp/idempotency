@@ -5,7 +5,7 @@ go 1.26.8
 replace webtyp.com/idempotency => ../
 
 require (
-	webtyp.com/ddl v0.0.61
+	webtyp.com/ddl v0.0.62
 	webtyp.com/idempotency v0.1.24
 	webtyp.com/model v0.2.30
 	webtyp.com/orm v0.12.50
