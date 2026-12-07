@@ -6,7 +6,7 @@ replace webtyp.com/idempotency => ../
 
 require (
 	webtyp.com/ddl v0.0.62
-	webtyp.com/idempotency v0.1.27
+	webtyp.com/idempotency v0.1.28
 	webtyp.com/model v0.2.30
 	webtyp.com/orm v0.12.50
 	webtyp.com/router v0.5.16
@@ -30,7 +30,7 @@ require (
 	golang.org/x/tools v0.45.0 // indirect
 	howett.net/plist v1.0.0 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
-	webtyp.com/crud v0.0.26 // indirect
+	webtyp.com/crud v0.0.27 // indirect
 	webtyp.com/definitioncheck v0.0.3 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.15 // indirect
