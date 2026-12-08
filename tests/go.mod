@@ -6,7 +6,7 @@ replace webtyp.com/idempotency => ../
 
 require (
 	webtyp.com/ddl v0.0.62
-	webtyp.com/idempotency v0.1.33
+	webtyp.com/idempotency v0.1.34
 	webtyp.com/model v0.2.32
 	webtyp.com/orm v0.12.50
 	webtyp.com/router v0.5.16
@@ -35,7 +35,7 @@ require (
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.17 // indirect
 	webtyp.com/files v0.0.4 // indirect
-	webtyp.com/filetype v0.1.4 // indirect
+	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/fmt v1.0.4 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
