@@ -6,7 +6,7 @@ replace webtyp.com/idempotency => ../
 
 require (
 	webtyp.com/ddl v0.0.64
-	webtyp.com/idempotency v0.1.36
+	webtyp.com/idempotency v0.1.37
 	webtyp.com/model v0.2.34
 	webtyp.com/orm v0.12.66
 	webtyp.com/router v0.5.23
@@ -31,7 +31,7 @@ require (
 	howett.net/plist v1.0.0 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
 	webtyp.com/crud v0.0.42 // indirect
-	webtyp.com/definitioncheck v0.0.14 // indirect
+	webtyp.com/definitioncheck v0.0.16 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.17 // indirect
 	webtyp.com/files v0.0.4 // indirect
