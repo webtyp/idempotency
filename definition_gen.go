@@ -4,28 +4,25 @@ package idempotency
 
 import (
 	"webtyp.com/model"
-	"webtyp.com/orm"
 	"webtyp.com/time"
 )
 
 type Record struct {
-	Id          string
-	Method      string
-	Path        string
-	State       string
-	Status      int64
-	Body        []byte
+	Id string
+	Method string
+	Path string
+	State string
+	Status int64
+	Body []byte
 	ContentType string
-	CreatedAt   time.Nano
+	CreatedAt time.Nano
 }
 
 func (m *Record) ModelName() string { return "idempotency_record" }
 
 func (m *Record) Schema() []model.Field { return RecordModel.Fields }
 
-func (m *Record) Pointers() []any {
-	return []any{&m.Id, &m.Method, &m.Path, &m.State, &m.Status, &m.Body, &m.ContentType, (*int64)(&m.CreatedAt)}
-}
+func (m *Record) Pointers() []any { return []any{&m.Id, &m.Method, &m.Path, &m.State, &m.Status, &m.Body, &m.ContentType, (*int64)(&m.CreatedAt)} }
 
 func (m *Record) IsNil() bool { return m == nil }
 
@@ -41,38 +38,22 @@ func (m *Record) EncodeFields(w model.FieldWriter) {
 }
 
 func (m *Record) DecodeFields(r model.FieldReader) {
-	if v, ok := r.String("id"); ok {
-		m.Id = v
-	}
-	if v, ok := r.String("method"); ok {
-		m.Method = v
-	}
-	if v, ok := r.String("path"); ok {
-		m.Path = v
-	}
-	if v, ok := r.String("state"); ok {
-		m.State = v
-	}
-	if v, ok := r.Int("status"); ok {
-		m.Status = v
-	}
-	if v, ok := r.Bytes("body"); ok {
-		m.Body = v
-	}
-	if v, ok := r.String("content_type"); ok {
-		m.ContentType = v
-	}
-	if v, ok := r.Int("created_at"); ok {
-		m.CreatedAt = time.Nano(v)
-	}
+	if v, ok := r.String("id"); ok { m.Id = v }
+	if v, ok := r.String("method"); ok { m.Method = v }
+	if v, ok := r.String("path"); ok { m.Path = v }
+	if v, ok := r.String("state"); ok { m.State = v }
+	if v, ok := r.Int("status"); ok { m.Status = v }
+	if v, ok := r.Bytes("body"); ok { m.Body = v }
+	if v, ok := r.String("content_type"); ok { m.ContentType = v }
+	if v, ok := r.Int("created_at"); ok { m.CreatedAt = time.Nano(v) }
 }
 
 type RecordList []*Record
 
-func (s *RecordList) Len() int                         { return len(*s) }
-func (s *RecordList) At(i int) model.Fielder           { return (*s)[i] }
-func (s *RecordList) Append() model.Fielder            { v := &Record{}; *s = append(*s, v); return v }
-func (s *RecordList) IsNil() bool                      { return s == nil }
+func (s *RecordList) Len() int             { return len(*s) }
+func (s *RecordList) At(i int) model.Fielder { return (*s)[i] }
+func (s *RecordList) Append() model.Fielder  { v := &Record{}; *s = append(*s, v); return v }
+func (s *RecordList) IsNil() bool          { return s == nil }
 func (s *RecordList) EncodeFields(_ model.FieldWriter) {}
 func (s *RecordList) DecodeFields(_ model.FieldReader) {}
 
@@ -80,39 +61,26 @@ func (m *Record) Validate(action byte) error {
 	return model.ValidateFields(action, m)
 }
 
+func (*Record) Allow() model.Action     { return RecordModel.Allow }
+func (*RecordList) Allow() model.Action { return RecordModel.Allow }
+
 var Record_ = struct {
-	Id          string
-	Method      string
-	Path        string
-	State       string
-	Status      string
-	Body        string
+	Id string
+	Method string
+	Path string
+	State string
+	Status string
+	Body string
 	ContentType string
-	CreatedAt   string
+	CreatedAt string
 }{
-	Id:          "id",
-	Method:      "method",
-	Path:        "path",
-	State:       "state",
-	Status:      "status",
-	Body:        "body",
+	Id: "id",
+	Method: "method",
+	Path: "path",
+	State: "state",
+	Status: "status",
+	Body: "body",
 	ContentType: "content_type",
-	CreatedAt:   "created_at",
+	CreatedAt: "created_at",
 }
 
-func ReadOneRecord(qb *orm.QB, model *Record) (*Record, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllRecord(qb *orm.QB) (RecordList, error) {
-	var results RecordList
-	err := qb.ReadAll(
-		func() model.Model { return &Record{} },
-		func(m model.Model) { results = append(results, m.(*Record)) },
-	)
-	return results, err
-}

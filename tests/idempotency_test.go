@@ -276,7 +276,8 @@ func TestPurge(t *testing.T) {
 	if n != 2 {
 		t.Fatalf("purged %d, want 2", n)
 	}
-	left, err := idempotency.ReadAllRecord(e.db.Query(&idempotency.Record{}))
+	var left idempotency.RecordList
+	err = e.db.Query(&idempotency.Record{}).ReadList(&left)
 	if err != nil {
 		t.Fatal(err)
 	}

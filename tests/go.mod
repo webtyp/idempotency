@@ -5,12 +5,12 @@ go 1.26.8
 replace webtyp.com/idempotency => ../
 
 require (
-	webtyp.com/ddl v0.0.62
-	webtyp.com/idempotency v0.1.34
-	webtyp.com/model v0.2.32
-	webtyp.com/orm v0.12.50
-	webtyp.com/router v0.5.16
-	webtyp.com/server v0.2.149
+	webtyp.com/ddl v0.0.64
+	webtyp.com/idempotency v0.1.35
+	webtyp.com/model v0.2.33
+	webtyp.com/orm v0.12.66
+	webtyp.com/router v0.5.23
+	webtyp.com/server v0.2.158
 	webtyp.com/storage v0.2.9
 	webtyp.com/time v0.6.8
 )
@@ -30,7 +30,7 @@ require (
 	golang.org/x/tools v0.45.0 // indirect
 	howett.net/plist v1.0.0 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
-	webtyp.com/crud v0.0.27 // indirect
+	webtyp.com/crud v0.0.42 // indirect
 	webtyp.com/definitioncheck v0.0.14 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.17 // indirect
@@ -41,4 +41,5 @@ require (
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/pwa v0.2.24 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
+	webtyp.com/unixid v0.3.6 // indirect
 )

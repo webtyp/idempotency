@@ -68,7 +68,8 @@ func (s *Store) Purge(before time.Nano) (int, error) {
 		before time.Nano
 	}{{stateDone, before}, {stateInProgress, staleBefore}} {
 		qb := s.db.Query(&Record{}).Where(Record_.State).Eq(c.state).Where(Record_.CreatedAt).Lt(c.before)
-		list, err := ReadAllRecord(qb)
+		var list RecordList
+		err := qb.ReadList(&list)
 		if err != nil {
 			return n, err
 		}
