@@ -8,8 +8,8 @@ require (
 	webtyp.com/ddl v0.0.66
 	webtyp.com/idempotency v0.1.37
 	webtyp.com/model v0.2.35
-	webtyp.com/orm v0.12.73
-	webtyp.com/router v0.5.25
+	webtyp.com/orm v0.12.74
+	webtyp.com/router v0.5.26
 	webtyp.com/server v0.2.158
 	webtyp.com/storage v0.2.14
 	webtyp.com/time v0.6.8
@@ -30,7 +30,7 @@ require (
 	golang.org/x/tools v0.45.0 // indirect
 	howett.net/plist v1.0.0 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
-	webtyp.com/crud v0.0.50 // indirect
+	webtyp.com/crud v0.0.51 // indirect
 	webtyp.com/definitioncheck v0.0.17 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.22 // indirect
