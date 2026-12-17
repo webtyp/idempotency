@@ -3,7 +3,7 @@ module webtyp.com/idempotency
 go 1.26.8
 
 require (
-	webtyp.com/ddl v0.0.67
+	webtyp.com/ddl v0.0.68
 	webtyp.com/json v0.5.40
 	webtyp.com/model v0.2.36
 	webtyp.com/orm v0.12.77
@@ -13,7 +13,7 @@ require (
 
 require (
 	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/crud v0.0.54 // indirect
+	webtyp.com/crud v0.0.55 // indirect
 	webtyp.com/definitioncheck v0.0.18 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.23 // indirect
@@ -22,6 +22,6 @@ require (
 	webtyp.com/fmt v1.0.4 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/securityevent v0.0.12 // indirect
-	webtyp.com/storage v0.2.15 // indirect
+	webtyp.com/storage v0.2.16 // indirect
 	webtyp.com/unixid v0.3.7 // indirect
 )
