@@ -10,7 +10,7 @@ require (
 	webtyp.com/model v0.2.36
 	webtyp.com/orm v0.12.79
 	webtyp.com/router v0.5.29
-	webtyp.com/server v0.2.167
+	webtyp.com/server v0.2.168
 	webtyp.com/storage v0.2.16
 	webtyp.com/time v0.6.9
 )
@@ -35,7 +35,7 @@ require (
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.18 // indirect
 	webtyp.com/device v0.1.6 // indirect
-	webtyp.com/env v0.1.8 // indirect
+	webtyp.com/env v0.1.9 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.23 // indirect
 	webtyp.com/files v0.0.4 // indirect
@@ -43,7 +43,7 @@ require (
 	webtyp.com/fmt v1.0.5 // indirect
 	webtyp.com/js v0.1.14 // indirect
 	webtyp.com/json v0.5.40 // indirect
-	webtyp.com/keyring v0.2.13 // indirect
+	webtyp.com/keyring v0.2.14 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/pwa v0.2.69 // indirect
 	webtyp.com/securityevent v0.0.13 // indirect
