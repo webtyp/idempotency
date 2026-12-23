@@ -5,13 +5,13 @@ go 1.27.4
 replace webtyp.com/idempotency => ../
 
 require (
-	webtyp.com/ddl v0.0.68
-	webtyp.com/idempotency v0.1.43
-	webtyp.com/model v0.2.36
-	webtyp.com/orm v0.12.80
-	webtyp.com/router v0.5.29
+	webtyp.com/ddl v0.0.69
+	webtyp.com/idempotency v0.1.44
+	webtyp.com/model v0.2.38
+	webtyp.com/orm v0.12.81
+	webtyp.com/router v0.5.30
 	webtyp.com/server v0.2.172
-	webtyp.com/storage v0.2.16
+	webtyp.com/storage v0.2.17
 	webtyp.com/time v0.6.9
 )
 
@@ -31,13 +31,13 @@ require (
 	howett.net/plist v1.0.0 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/context v0.0.23 // indirect
-	webtyp.com/crud v0.0.57 // indirect
+	webtyp.com/crud v0.0.58 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.19 // indirect
 	webtyp.com/device v0.1.6 // indirect
 	webtyp.com/env v0.1.10 // indirect
 	webtyp.com/escape v0.1.0 // indirect
-	webtyp.com/events v0.1.23 // indirect
+	webtyp.com/events v0.1.24 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/fmt v1.0.5 // indirect
@@ -46,6 +46,6 @@ require (
 	webtyp.com/keyring v0.2.15 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/pwa v0.2.72 // indirect
-	webtyp.com/securityevent v0.0.13 // indirect
+	webtyp.com/securityevent v0.0.14 // indirect
 	webtyp.com/unixid v0.3.8 // indirect
 )
