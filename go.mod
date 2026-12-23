@@ -6,7 +6,7 @@ require (
 	webtyp.com/ddl v0.0.69
 	webtyp.com/json v0.5.40
 	webtyp.com/model v0.2.38
-	webtyp.com/orm v0.12.81
+	webtyp.com/orm v0.12.82
 	webtyp.com/router v0.5.30
 	webtyp.com/time v0.6.9
 )
@@ -14,8 +14,8 @@ require (
 require (
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/context v0.0.23 // indirect
-	webtyp.com/crud v0.0.58 // indirect
-	webtyp.com/definitioncheck v0.0.19 // indirect
+	webtyp.com/crud v0.0.59 // indirect
+	webtyp.com/definitioncheck v0.0.20 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.24 // indirect
 	webtyp.com/files v0.0.4 // indirect
