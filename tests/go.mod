@@ -7,10 +7,10 @@ replace webtyp.com/idempotency => ../
 require (
 	webtyp.com/ddl v0.0.71
 	webtyp.com/idempotency v0.1.49
-	webtyp.com/model v0.3.0
+	webtyp.com/model v0.3.2
 	webtyp.com/orm v0.13.3
 	webtyp.com/router v0.5.34
-	webtyp.com/server v0.2.188
+	webtyp.com/server v0.2.189
 	webtyp.com/storage v0.3.1
 	webtyp.com/time v0.7.2
 )
