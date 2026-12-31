@@ -10,7 +10,7 @@ require (
 	webtyp.com/model v0.3.2
 	webtyp.com/orm v0.13.3
 	webtyp.com/router v0.5.34
-	webtyp.com/server v0.2.190
+	webtyp.com/server v0.2.191
 	webtyp.com/storage v0.3.1
 	webtyp.com/time v0.7.2
 )
@@ -44,13 +44,13 @@ require (
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/fmt v1.0.6 // indirect
-	webtyp.com/html v0.0.46 // indirect
+	webtyp.com/html v0.0.47 // indirect
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/keyring v0.2.21 // indirect
 	webtyp.com/lang v0.1.31 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/pwa v0.3.6 // indirect
+	webtyp.com/pwa v0.3.7 // indirect
 	webtyp.com/securityevent v0.0.18 // indirect
 	webtyp.com/unixid v0.3.11 // indirect
 	webtyp.com/widget v0.6.62 // indirect
